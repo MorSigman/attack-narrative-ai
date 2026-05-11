@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python -m pytest tests/ -v --tb=short)",
+      "Bash(pip install *)",
+      "Bash(python -m pytest tests/test_parser.py tests/test_detection_rules.py tests/test_risk_score.py tests/test_attack_chain_builder.py tests/test_playbook_engine.py -v --tb=short)"
+    ]
+  }
+}
